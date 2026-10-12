@@ -34,7 +34,7 @@ Organize chapters around research questions, improve Chinese prose in its techni
 
 **Supported inputs:** pasted text, PDF, DOCX, and single-file or multi-file LaTeX projects. The agent environment provides reading, editing, search and compilation tools; the skill provides writing guidance and workflows. Operational guides are maintained in Chinese.
 
-> **Main branch v0.7.0** · [Download the release](https://github.com/Jinghao-coding/cs-phd-writing/releases/tag/v0.7.0) · [Changelog](CHANGELOG.md)
+> **Main branch v0.7.1** · [Download the release](https://github.com/Jinghao-coding/cs-phd-writing/releases/tag/v0.7.1) · [Changelog](CHANGELOG.md)
 
 <a id="quick-start"></a>
 ## Quick start
@@ -189,7 +189,7 @@ See [project configuration](references/project-profile.md), or merge the [projec
 | **Reading and delivery** | Read source materials, plan figures and review the manuscript | [Input reading](references/input-reading.md) · [Figure planning](references/figure-design.md) · [Manuscript review](references/manuscript-audit.md) |
 | **Tools and evaluation** | Inspect protected-content differences, terminology and overediting | [Language tools](references/language-tools.md) · [Evaluation method](evals/revision-evaluation.md) · [Research sources](references/language-research-sources.md) |
 
-The [evaluation directory](evals/) contains **62 synthetic cases**, **2 analyses of real revision excerpts**, multiple acceptable answers and versioned records. The two real excerpts come from one paper and distinguish clarity edits from changes to scientific meaning. Evaluation covers problem resolution, meaning preservation, readability, overediting and document integrity separately.
+The [evaluation directory](evals/) contains **72 synthetic cases**, **2 analyses of real revision excerpts**, multiple acceptable answers and versioned records. The two real excerpts come from one paper and distinguish clarity edits from changes to scientific meaning. Evaluation covers problem resolution, meaning preservation, readability, overediting and document integrity separately.
 
 The read-only helper uses the Python standard library:
 

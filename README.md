@@ -185,7 +185,7 @@ git clone https://github.com/Jinghao-coding/cs-phd-writing.git "$HOME/.claude/sk
 | **阅读与交付** | 读取材料，规划图文，核对全文 | [输入读取](references/input-reading.md) · [配图规划](references/figure-design.md) · [全文审阅](references/manuscript-audit.md) |
 | **工具与修订评估** | 比较公式、引用和数字，检查术语候选与过度修改 | [工具入口](references/language-tools.md) · [评估方法](evals/revision-evaluation.md) · [研究来源](references/language-research-sources.md) |
 
-[评估目录](evals/)提供 **72 个合成案例**、**2 个公开真实修订分析切片**、多参考验收要求及版本记录。两个真实切片来自同一篇论文，分别讨论清晰性修改和科学含义变化。评估分开检查问题修复、含义保持、可读性、过度修改和文档完整性。
+[评估目录](evals/)提供 **73 个合成案例**、**2 个公开真实修订分析切片**、多参考验收要求及版本记录。两个真实切片来自同一篇论文，分别讨论清晰性修改和科学含义变化。评估分开检查问题修复、含义保持、可读性、过度修改和文档完整性。
 
 只读辅助检查使用 Python 标准库，无额外依赖：
 

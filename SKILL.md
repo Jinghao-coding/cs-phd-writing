@@ -35,6 +35,8 @@ metadata:
 
 具体语言问题按[论述与表达](references/style-and-discourse.md)查找句法、衔接和段落指南。涉及 Agent 角色、工具调用或记忆语义时，可查[Agent 系统表述](references/agent-systems-expression.md)。
 
+起草、改写和审阅正文时，连读上段末尾与本段前两句，删去只重复上文或预告下句的[段首概括短句](references/chinese-expression.md#避免标签式段首)。[引入图表](references/style-and-discourse.md#在论证中引入图表)时，顺着研究问题解释过程或结果，确保暂时遮住图表也能读懂论述。交付前用这两项标准复查拟稿，尤其留意为引出图表而新加的首句。
+
 ## 完成与交付
 
 - 语言改写保留已核实的含义、条件和术语，以及公式、数值、标签、引用键和宏。实质更正须有可定位的证据。区分来源报道、当前推断、已验证结果与计划。

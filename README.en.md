@@ -189,7 +189,7 @@ See [project configuration](references/project-profile.md), or merge the [projec
 | **Reading and delivery** | Read source materials, plan figures and review the manuscript | [Input reading](references/input-reading.md) · [Figure planning](references/figure-design.md) · [Manuscript review](references/manuscript-audit.md) |
 | **Tools and evaluation** | Inspect protected-content differences, terminology and overediting | [Language tools](references/language-tools.md) · [Evaluation method](evals/revision-evaluation.md) · [Research sources](references/language-research-sources.md) |
 
-The [evaluation directory](evals/) contains **73 synthetic cases**, **2 analyses of real revision excerpts**, multiple acceptable answers and versioned records. The two real excerpts come from one paper and distinguish clarity edits from changes to scientific meaning. Evaluation covers problem resolution, meaning preservation, readability, overediting and document integrity separately.
+The [evaluation directory](evals/) contains **75 synthetic cases**, **2 analyses of real revision excerpts**, multiple acceptable answers and versioned records. The two real excerpts come from one paper and distinguish clarity edits from changes to scientific meaning. Evaluation covers problem resolution, meaning preservation, readability, overediting and document integrity separately.
 
 The read-only helper uses the Python standard library:
 
